@@ -14,6 +14,16 @@ I appen kan man välja eller söka efter en specifik aktie, t.ex. NVIDIA, och se
 - Det som skiljer mest mellan grupperna är volatilitet och kursfall (max_fall), enligt Random Forest och SHAP.
 - ARI mellan kluster och sektorer är bara 0,03, så klustren följer inte sektorerna. Vissa sektorer (t.ex. Utilities) håller till stor del ihop, medan andra (t.ex. Technology och Health Care) är mer utspridda.
 
+## VG-delar
+
+- **Extern data (2):** hämtad via API från Nasdaq, SEC EDGAR och Yahoo Finance
+- **Jämförelse av metoder (6.3):** K-means, Ward och Gaussian Mixture, med motivering av valet
+- **Feature importance (8):** Random Forest, permutation importance och SHAP
+- **Avancerat experiment (9):** jämförelse mellan kluster och sektorer
+- **App för slutanvändare:** Streamlit-appen, publicerad på Streamlit Community Cloud (länk ovan)
+- **Installationsinstruktioner:** se "Köra projektet lokalt" nedan
+
+
 ## Datakällor
 
 Datan har hämtats från 3 källor med `src/fetch_data.py`:
@@ -67,7 +77,7 @@ pip install -r requirements.txt
 python -m streamlit run app/app.py
 ```
 
-**Köra analysen:** öppna `notebooks/analys.ipynb` och kör alla celler. Rådatan finns redan i `data/raw/`, så inga API-anrop behövs.
+**Köra analysen:** Installera Jupyter (`pip install jupyter`), öppna `notebooks/analys.ipynb` och kör alla celler. Rådatan finns redan i `data/raw/`, så inga API-anrop behövs.
 
 
 ## Begränsningar
